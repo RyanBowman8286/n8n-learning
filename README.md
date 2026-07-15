@@ -3,8 +3,8 @@ Learning n8n workflows, AI automations, APIs, and integrations
 
 ## Goals
 
-- Learn workflow automation
-- Understand APIs and integrations
-- Build practical AI workflows
-- Explore enterprise use cases
-- Document lessons learned
+- Learn n8n workflow automation
+- Understand APIs and system integrations
+- Explore AI agents and enterprise automation
+- Build practical workflows
+- Document lessons learned along the way
